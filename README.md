@@ -18,6 +18,5 @@ Welcome to my GitHub profile! I'm Livia and I'm a second-year student in the mas
 ### ⚡️ Let's Build Something Awesome Together!
 - Whether it's coding, prototyping, or dreaming up innovative solutions, I'm eager to collaborate and make a positive impact. Let's connect and create something amazing! 🚀
 
-  
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=liviacardaccia02&layout=donut&langs_count=5&theme=dracula)](https://github-stats-extended.vercel.app/api/top-langs?username=liviacardaccia02&layout=donut&langs_count=5&theme=dracula)
 ![liviacardaccia02's Streak](https://github-readme-streak-stats.herokuapp.com/?user=liviacardaccia02&theme=dracula&hide_border=true)
-![liviacardaccia02's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=liviacardaccia02&theme=dracula&show_icons=true&hide_border=true&layout=compact)
