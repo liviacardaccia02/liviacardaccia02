@@ -1,22 +1,19 @@
 # Hey there! 🌸
 
-Welcome to my GitHub profile! I'm Livia and I've just started my master in Autonomous Systems and Intelligent Robots in Polytech Nice-Sophia, in the South of France. 🍃
+Welcome to my GitHub profile! I'm Livia and I'm a second-year student in the master’s program in Autonomous Systems and Intelligent Robots at the KTH Royal Institute of Technology, in Stockholm.🌱
 
 ### 🔭 Currently Working On:
-- A Research&Development project using a Turtle Bot.
-- Some coding projects to dive deep into C++ programming.
-- Exploring new technologies and tinkering with IoT devices.
-
-### 🌱 Currently Learning:
-- Prototyping and hardware development for IoT projects.
-- New technologies for Embedded AI.
+- **Deep Learning Architectures**: Studying and training Deep Neural Networks from scratch as part of coursework.
+- **Neuromorphic Engineering**: Conducting research on Spiking Neural Networks (SNNs) to optimize energy-efficient learning in edge computing.
+- **High-performance C++ & GPU Programming**: Developing hardware-accelerated algorithms (CUDA/C++) for autonomous systems and real-time computation.
 
 ### 👯 Looking to Collaborate On:
-- Projects related to IoT, smart devices, and environmental sustainability.
-- Open-source initiatives that promote accessibility and inclusivity in technology.
+- Open-Source C++ and ROS/ROS2 projects focused on autonomous navigation, motion planning, and real-time control.
+- Embedded systems and IoT projects applied to environmental sustainability.
+- Open-source initiatives that leverage engineering for accessibility, inclusivity, and tangible real-world impact.
 
 ### 📫 How to Reach Me:
-- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/livia-cardaccia/).
+- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/livia-cardaccia/) or [click here](mailto:liviacardaccia99@gmail.com) to send me an email.
 
 ### ⚡️ Let's Build Something Awesome Together!
 - Whether it's coding, prototyping, or dreaming up innovative solutions, I'm eager to collaborate and make a positive impact. Let's connect and create something amazing! 🚀
@@ -24,18 +21,3 @@ Welcome to my GitHub profile! I'm Livia and I've just started my master in Auton
   
 ![liviacardaccia02's Streak](https://github-readme-streak-stats.herokuapp.com/?user=liviacardaccia02&theme=dracula&hide_border=true)
 ![liviacardaccia02's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=liviacardaccia02&theme=dracula&show_icons=true&hide_border=true&layout=compact)
-
-<!--
-**liviacardaccia02/liviacardaccia02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
