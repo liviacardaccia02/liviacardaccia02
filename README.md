@@ -13,7 +13,7 @@ Welcome to my GitHub profile! I'm Livia and I'm a second-year student in the mas
 - Open-source initiatives that leverage engineering for accessibility, inclusivity, and tangible real-world impact.
 
 ### 📫 How to Reach Me:
-- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/livia-cardaccia/) or [click here](mailto:liviacardaccia99@gmail.com) to send me an email.
+- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/livia-cardaccia/) or [send me an email](mailto:liviacardaccia99@gmail.com).
 
 ### ⚡️ Let's Build Something Awesome Together!
 - Whether it's coding, prototyping, or dreaming up innovative solutions, I'm eager to collaborate and make a positive impact. Let's connect and create something amazing! 🚀
