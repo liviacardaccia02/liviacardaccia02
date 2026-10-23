@@ -31,6 +31,6 @@ Have an interesting project, an idea to experiment with, or an opportunity to co
 - [Connect with me on LinkedIn](https://www.linkedin.com/in/livia-cardaccia/)
 - [Send me an email](mailto:liviacardaccia99@gmail.com)
 
-**Curious minds, good code, and a little bit of trial and error — that's how great things get built.** ✨
+**Curious minds, good code, and a little bit of trial and error - that's how great things get built.** ✨
 
 [![My Skills](https://skillicons.dev/icons?i=anaconda,arduino,bash,cpp,cmake,git,gradle,js,linux,matlab,py,raspberrypi,tensorflow&theme=light)](https://skillicons.dev)
