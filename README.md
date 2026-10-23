@@ -4,7 +4,9 @@
 
 Welcome to my little corner of GitHub! 🌱 I'm currently pursuing a Double Master's in Autonomous Systems and Intelligent Robots at **KTH Royal Institute of Technology in Stockholm** and **Polytech Nice Sophia**.
 
-I enjoy turning ideas into working systems; it can be designing an algorithm, debugging a tricky implementation, connecting hardware and software, or experimenting with machine learning. I'm especially interested in projects where **solid software engineering meets intelligent problem-solving**.
+Back in high school, I never saw a single line of code as I was studying foreign languages. Then I jumped into Computer Science and I still had to deal with a lot of languages, just a different kind😅 
+
+It's been quite a journey ever since! I found out how much I enjoy turning ideas into working systems, whether it is designing an algorithm, debugging a tricky implementation, connecting hardware and software, or experimenting with machine learning. I'm especially interested in projects where **solid software engineering meets intelligent problem-solving**.
 
 ### What I Like
 
