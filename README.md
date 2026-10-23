@@ -1,22 +1,35 @@
-# Hey there! 🌸
+# Hey there!🌸
 
-Welcome to my GitHub profile! I'm Livia and I'm a second-year student in the master’s program in Autonomous Systems and Intelligent Robots at the KTH Royal Institute of Technology, in Stockholm.🌱
+**Computer Science Engineer | MSc Student at KTH | Software Engineering · Applied AI/ML · Reinforcement Learning**
 
-### 🔭 Currently Working On:
-- **Deep Learning Architectures**: Studying and training Deep Neural Networks from scratch as part of coursework.
-- **Neuromorphic Engineering**: Conducting research on Spiking Neural Networks (SNNs) to optimize energy-efficient learning in edge computing.
-- **High-performance C++ & GPU Programming**: Developing hardware-accelerated algorithms (CUDA/C++) for autonomous systems and real-time computation.
+Welcome to my little corner of GitHub! 🌱 I'm currently pursuing a Double Master's in Autonomous Systems and Intelligent Robots at **KTH Royal Institute of Technology in Stockholm** and **Polytech Nice Sophia**.
 
-### 👯 Looking to Collaborate On:
-- Open-Source C++ and ROS/ROS2 projects focused on autonomous navigation, motion planning, and real-time control.
-- Embedded systems and IoT projects applied to environmental sustainability.
-- Open-source initiatives that leverage engineering for accessibility, inclusivity, and tangible real-world impact.
+I enjoy turning ideas into working systems; it can be designing an algorithm, debugging a tricky implementation, connecting hardware and software, or experimenting with machine learning. I'm especially interested in projects where **solid software engineering meets intelligent problem-solving**.
 
-### 📫 How to Reach Me:
-- Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/livia-cardaccia/) or [send me an email](mailto:liviacardaccia99@gmail.com).
+### What I Like
 
-### ⚡️ Let's Build Something Awesome Together!
-- Whether it's coding, prototyping, or dreaming up innovative solutions, I'm eager to collaborate and make a positive impact. Let's connect and create something amazing! 🚀
+- 💻 **Software & Algorithms:** C++, Python, data structures, graph algorithms, and problem-solving.
+- 🤖 **Applied AI & Reinforcement Learning:** neural networks, optimization, and learning-based decision-making.
+- 🔌 **Systems & IoT:** embedded software, backend/frontend integration, and connected devices.
+- 🧪 **Learning by Building:** experimenting, testing ideas, debugging, and improving things until they work.
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=liviacardaccia02&layout=donut&langs_count=5&theme=dracula)](https://github-stats-extended.vercel.app/api/top-langs?username=liviacardaccia02&layout=donut&langs_count=5&theme=dracula)
-![liviacardaccia02's Streak](https://github-readme-streak-stats.herokuapp.com/?user=liviacardaccia02&theme=dracula&hide_border=true)
+### What I'm Proud of
+
+A few projects that show the kinds of problems I like exploring:
+
+- 🗺️ [**Map Path Finder**](https://github.com/liviacardaccia02/Map-Path-Finder) A C++ application comparing BFS, Dijkstra, and A* for graph-based pathfinding, with a Qt visualizer and CLI regression tests.
+- 🧠 [**PSO vs. CBO**](https://github.com/liviacardaccia02/PSO-vs-CBO) An experimental comparison of optimization algorithms, with a focus on reproducible benchmarking.
+- 🚗 [**RL Adaptive Cruise Control**](https://github.com/liviacardaccia02/RL-Adaptive-Cruise-Control-Algorithm-Analysis) Exploring Q-Learning, SARSA, and SARSA(λ) in a simulated vehicle-following environment.
+- 🌿 [**Smart Air Purifier**](https://github.com/liviacardaccia02/Smart-Air-Purifier) An IoT prototype connecting environmental sensors, ESP32 firmware, MQTT, a Java backend, and a web dashboard.
+
+I'm continuously strengthening my software engineering foundations while exploring AI/ML, intelligent systems, and algorithm design. I enjoy collaborating with people who like asking questions, sharing ideas, and building things that solve real problems.
+
+### Let's Connect!🤝
+
+Have an interesting project, an idea to experiment with, or an opportunity to collaborate? I'd love to hear about it!
+
+- [Connect with me on LinkedIn](https://www.linkedin.com/in/livia-cardaccia/)
+- [Send me an email](mailto:liviacardaccia99@gmail.com)
+
+**Curious minds, good code, and a little bit of trial and error — that's how great things get built.** ✨
+
