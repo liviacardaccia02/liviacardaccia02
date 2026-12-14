@@ -26,6 +26,7 @@ It's been quite a journey ever since! I found out how much I enjoy turning hard 
 A few projects that show the kinds of problems I like exploring:
 
 - 🗺️ [**Map Path Finder**](https://github.com/liviacardaccia02/Map-Path-Finder) A C++ application comparing BFS, Dijkstra, and A* for graph-based pathfinding, with a Qt visualizer and CLI regression tests.
+- 🧳 [**UWB Person-Following Robot**](https://github.com/Azhiry/Trilateration) A TurtleBot3 that follows a person using Ultra-Wideband ranging and trilateration (team project). I built the hardware and wrote the ESP32 embedded firmware.
 - 🧠 [**PSO vs. CBO**](https://github.com/liviacardaccia02/PSO-vs-CBO) An experimental comparison of optimization algorithms, with a focus on reproducible benchmarking.
 - 🚗 [**RL Adaptive Cruise Control**](https://github.com/liviacardaccia02/RL-Adaptive-Cruise-Control-Algorithm-Analysis) Exploring Q-Learning, SARSA, and SARSA(λ) in a simulated vehicle-following environment.
 - 🌿 [**Smart Air Purifier**](https://github.com/liviacardaccia02/Smart-Air-Purifier) An IoT prototype connecting environmental sensors, ESP32 firmware, MQTT, a Java backend, and a web dashboard (my Bachelor's thesis project).
