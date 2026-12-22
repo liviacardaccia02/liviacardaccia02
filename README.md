@@ -1,6 +1,6 @@
 # Hey there!🌸
 
-**Computer Science Engineer | MSc Student at KTH | Software Engineering · Applied AI · Player Experience**
+**Software Engineer bridging tech and community | Thesis @ EA - LLMs for player experience | MSc KTH & Polytech Nice | Marketing & PR Strategist @ KTH Developer Society**
 
 Welcome to my little corner of GitHub! 🌱 I'm a Master's student in Computer Science and Engineering at **KTH Royal Institute of Technology in Stockholm**, in a Double Degree with **Université Côte d'Azur (Polytech Nice-Sophia)** through EIT Digital.
 
@@ -10,7 +10,7 @@ It's been quite a journey ever since! I found out how much I enjoy turning hard 
 
 ### 🔭 Right now
 
-- 🎮 **Master's thesis:** researching how to evaluate player experience in AI-driven games, using LLMs to adapt the questions we ask players and to synthesize their feedback. It's my first time working with LLMs and with Human-Computer Interaction, and I'm loving the learning curve.
+- 🎮 **Master's thesis at Electronic Arts:** researching how to evaluate player experience in AI-driven games, using LLMs to adapt the questions we ask players and to synthesize their feedback. It's my first time working with LLMs and with Human-Computer Interaction, and I'm loving the learning curve.
 - 🤝 **KTH Developer Society:** I help run a student-led community that bridges the gap between academia and industry, as Marketing & PR Strategist.
 
 ### What I Like
